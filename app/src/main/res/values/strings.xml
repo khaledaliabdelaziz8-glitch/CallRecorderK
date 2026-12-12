@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مسجل المكالمات الاحترافي</string>
+    <string name="voip_listener_name">مراقب مكالمات النت (واتساب / بوتيم / إيمو)</string>
+</resources>
